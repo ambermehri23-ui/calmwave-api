@@ -8,7 +8,7 @@ import os
 app = FastAPI()
 
 # ===== LOAD MODEL AND TOKENIZER (Global scope to load once) =====
-MODEL_PATH = "./deberta_emotion_model"
+MODEL_PATH = "calamwave/calmwave-deberta-emotion"
 
 try:
     # Load tokenizer
